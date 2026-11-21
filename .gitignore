@@ -1,0 +1,4 @@
+.env
+learn/
+__pycache__/
+*.pyc
